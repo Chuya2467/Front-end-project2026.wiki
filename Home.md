@@ -1,4 +1,4 @@
-#To-Do List PWA
+# To-Do List PWA
 
 This is a Progressive Web Application built using Angular and Ionic.
 
