@@ -14,3 +14,5 @@ This is a Progressive Web Application built using Angular and Ionic.
 * Ionic Framework
 * Ionic Storage
 * Capacitor Local Notifications
+
+<img width="1226" height="303" alt="image" src="https://github.com/user-attachments/assets/e988d2f9-f17b-4039-8825-25a43c4e64e8" />
